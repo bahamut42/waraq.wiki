@@ -78,5 +78,6 @@ planned instead.
 
 ## Why is the app called Waraq?
 
-Arabic for paper (ورق). It is what desktop wallpapers were
-called before they animated.
+Arabic for paper (ورق). I'm Saudi, the project is mine, and naming
+your desktop wallpaper app "paper" in your own language was too
+good to pass up.
